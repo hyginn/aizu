@@ -1,1 +1,1 @@
-# Aizu - non-linear text for collaborative cognition
+# Aizu 合図
